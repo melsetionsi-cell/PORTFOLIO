@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Timothy Nelson - Statistician | University of Nairobi" />
+    <title>Timothy Nelson | Statistician</title>
+    
+    <!-- Preconnect for faster Google Fonts loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+    
+    <!-- Font Awesome for icons (lightweight) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container nav-container">
+            <a href="#" class="logo">TN</a>
+            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" role="menubar">
+                <li><a href="#home" role="menuitem">Home</a></li>
+                <li><a href="#about" role="menuitem">About</a></li>
+                <li><a href="#services" role="menuitem">Services</a></li>
+                <li><a href="#projects" role="menuitem">Projects</a></li>
+                <li><a href="#skills" role="menuitem">Skills</a></li>
+                <li><a href="#contact" role="menuitem">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== HOME / HERO ==================== -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="badge">Welcome</span>
+                    <h1>I'm <span class="highlight">Timothy Nelson</span></h1>
+                    <p class="subtitle">Statistician &amp; Data Analyst</p>
+                    <p class="description">
+                        University of Nairobi &bull; Class of 2026<br />
+                        Turning complex data into clear, actionable insights.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                        <a href="TCV.pdf" class="btn btn-outline" download>
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img 
+                        src="profile.jpeg" 
+                        alt="Timothy Nelson - Statistician" 
+                        id="profilePhoto"
+                        loading="lazy"
+                        width="300"
+                        height="300"
+                    />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm <strong>Timothy Nelson</strong>, a statistician currently completing my 
+                        <strong>Bachelor's degree in Statistics</strong> at the 
+                        <strong>University of Nairobi</strong> (2022 &ndash; 2026).
+                    </p>
+                    <p>
+                        My academic journey has equipped me with a strong foundation in 
+                        statistical theory, data modeling, and real-world analytical problem-solving. 
+                        I believe data tells a story&mdash;my job is to translate that story into 
+                        decisions that drive progress.
+                    </p>
+                    <div class="about-stats">
+                        <div>
+                            <span class="stat-number">2026</span>
+                            <span class="stat-label">Graduation Year</span>
+                        </div>
+                        <div>
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Years of Study</span>
+                        </div>
+                        <div>
+                            <span class="stat-number">1</span>
+                            <span class="stat-label">Research Project</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-education">
+                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <div class="edu-item">
+                        <span class="edu-year">2022 &ndash; 2026</span>
+                        <p><strong>B.Sc. Statistics</strong><br />University of Nairobi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">What I Do</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Statistical Analysis</h3>
+                    <p>Descriptive &amp; inferential statistics, hypothesis testing, and regression modeling.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-database"></i>
+                    <h3>Data Wrangling</h3>
+                    <p>Cleaning, transforming, and preparing messy datasets for robust analysis.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>Predictive Modeling</h3>
+                    <p>Logistic regression, multinomial models, and machine learning for classification.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-chart-pie"></i>
+                    <h3>Data Visualization</h3>
+                    <p>Creating clear, compelling charts and dashboards to communicate insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <img src="project1.png" alt="Impact of Social Media on Mental Health" loading="lazy" />
+                    <div class="project-info">
+                        <h3>Social Media &amp; Mental Health</h3>
+                        <p>
+                            Research project using <strong>multinomial logistic regression</strong> 
+                            to model the relationship between social media usage patterns and 
+                            mental health outcomes among university students.
+                        </p>
+                        <span class="project-tag">Multinomial Logistic Regression</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 (placeholders – you can replace these) -->
+                <div class="project-card">
+                    <img src="project2.png" alt="Project 2 placeholder" loading="lazy" />
+                    <div class="project-info">
+                        <h3>Coming Soon</h3>
+                        <p>Another analysis project will be added here as I complete more work during my final year.</p>
+                        <span class="project-tag">In Progress</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="project3.png" alt="Project 3 placeholder" loading="lazy" />
+                    <div class="project-info">
+                        <h3>Coming Soon</h3>
+                        <p>Further projects from my coursework and independent research will appear here.</p>
+                        <span class="project-tag">In Progress</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <span class="skill-name">R / RStudio</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:85%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Python (Pandas, NumPy)</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:75%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">SPSS / Excel</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">SQL</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:65%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">Data Visualization (ggplot2, Matplotlib)</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:70%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span class="skill-name">LaTeX / Markdown</span>
+                    <div class="skill-bar"><div class="skill-fill" style="width:60%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-intro">Have a project in mind or want to collaborate? Reach out.</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Phone</strong>
+                            <a href="tel:+254703480282">+254 703 480 282</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:neltim19@gmail.com">neltim19@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Location</strong>
+                            <span>Nairobi, Kenya</span>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required />
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p class="form-note">* This is a demo form &mdash; set up a backend service to receive emails.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Timothy Nelson &bull; Built with <i class="fas fa-heart" aria-hidden="true"></i> in Nairobi</p>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
