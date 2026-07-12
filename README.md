@@ -1,60 +1,57 @@
-# PORTFOLIO
-Every project is an opportunity to learn, innovate, and create something meaningful. Welcome to my portfolio.
-# 🌐 Personal Portfolio Website
+#  Personal Portfolio Website
 
-Welcome to my personal portfolio website! This website showcases my skills, projects, experience, and journey as a developer. It serves as a central hub where visitors can learn more about me, explore my work, and connect with me.
+A responsive and modern personal portfolio website built using **HTML**, **CSS**, and **JavaScript**. This portfolio showcases my profile, projects, resume, and contact information.
 
-## 🚀 Features
+---
 
-- Responsive and modern design
+##  Project Structure
+
+```
+PORTFOLIO/
+│── index.html          # Main HTML file
+│── style.css           # Website styling
+│── script.js           # JavaScript functionality
+│── profile.jpeg        # Profile image
+│── project1.png        # Project 1 screenshot
+│── project2.png        # Project 2 screenshot
+│── project3.png        # Project 3 screenshot
+│── TCV.pdf             # Resume/CV
+└── README.md           # Project documentation
+```
+
+---
+
+##  Features
+
+- Responsive design for all devices
+- Clean and modern UI
 - About Me section
-- Skills and technologies
-- Featured projects
-- Experience and education
+- Skills section
+- Projects showcase
+- Resume download
 - Contact section
-- Social media links
-- Smooth navigation and animations
+- Smooth scrolling navigation
+- Interactive animations using JavaScript
 
-## 🛠️ Built With
+---
+
+##  Technologies Used
 
 - HTML5
 - CSS3
-- JavaScript
-- Bootstrap *(if applicable)*
-- Font Awesome
-- Google Fonts
+- JavaScript (ES6)
 
-> Update this section if you used other frameworks or libraries such as React, Tailwind CSS, or Node.js.
+---
 
-## 📂 Project Structure
+##  Getting Started
 
-```
-portfolio/
-├── assets/
-│   ├── css/
-│   ├── js/
-│   ├── images/
-│   └── icons/
-├── index.html
-├── README.md
-└── LICENSE
-```
-
-## 📸 Preview
-
-Add a screenshot or GIF of your portfolio here.
-
-```markdown
-![Portfolio Preview](assets/images/portfolio-preview.png)
-```
-
-## ⚙️ Installation
-
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/portfolio.git
+git clone https://github.com/your-username/portfolio.git
 ```
+
+### 2. Open the project
 
 Navigate to the project folder:
 
@@ -62,35 +59,71 @@ Navigate to the project folder:
 cd portfolio
 ```
 
-Open the project in your preferred code editor and launch `index.html` in your browser.
+### 3. Run the project
 
-## 💡 Customization
+Simply open `index.html` in your browser.
 
-Feel free to fork this repository and customize it with your own:
-
-- Personal information
-- Projects
-- Skills
-- Resume
-- Social links
-- Theme and colors
-
-## 📬 Contact
-
-If you'd like to collaborate or get in touch, feel free to reach out.
-
-- **Email:** your.email@neltim19@gmail.com
-- **LinkedIn:** https://linkedin.com/in/timothy-nelson-70a1bb3b5?utm_source=share_via&utm_content=profile&utm_medium=member_android
-- **GitHub:** https://github.com/melsetionsi
-
-## 📄 License
-
-This project is licensed under the MIT License. Feel free to use it as inspiration for your own portfolio.
-
-## ⭐ Support
-
-If you found this project helpful, consider giving it a ⭐ on GitHub. It helps others discover the project and motivates continued improvements.
+Or use the VS Code **Live Server** extension for a better development experience.
 
 ---
 
-### Thank you for visiting my portfolio! 🚀
+##  Screenshots
+
+### Home Page
+
+![Home](profile.jpeg)
+
+### Project Showcase
+
+- Project 1
+
+  ![Project 1](project1.png)
+
+- Project 2
+
+  ![Project 2](project2.png)
+
+- Project 3
+
+  ![Project 3](project3.png)
+
+---
+
+##  Resume
+
+My resume is available in the project folder.
+
+**File:** `TCV.pdf`
+
+---
+
+## 📬 Contact
+
+Feel free to connect with me.
+
+- Email: neltim19@gmail.com
+- LinkedIn: https://linkedin.com/in/timothy-nelson-70a1bb3b5?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- GitHub: https://github.com/melsetionsi
+
+---
+
+##  Future Improvements
+
+- Dark/Light mode
+- Blog section
+- Project filtering
+- Contact form with backend integration
+- More animations
+- Performance optimization
+
+---
+
+##  License
+
+This project is open-source and available under the **MIT License**.
+
+---
+
+##  Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
