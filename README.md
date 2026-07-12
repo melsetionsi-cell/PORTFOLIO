@@ -2,6 +2,7 @@
 
 A responsive and modern personal portfolio website built using **HTML**, **CSS**, and **JavaScript**. This portfolio showcases my profile, projects, resume, and contact information.
 
+Live demo: https://melsetionsi-cell.github.io/PORTFOLIO/
 ---
 
 ##  Project Structure
