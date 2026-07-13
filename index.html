@@ -252,12 +252,12 @@
                         <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
-                <form class="contact-form" id="contactForm">
-                    <input type="text" placeholder="Your Name" required />
-                    <input type="email" placeholder="Your Email" required />
-                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xjgnvwey" method="POST">
+                    <input type="text" name="name" placeholder="Your Name" required />
+                    <input type="email" name="email" placeholder="Your Email" required />
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
                     <button type="submit" class="btn btn-primary">Send Message</button>
-                    <p class="form-note">* This is a demo form &mdash; set up a backend service to receive emails.</p>
+                    <p class="form-note">* I'll get back to you within 24 hours.</p>
                 </form>
             </div>
         </div>

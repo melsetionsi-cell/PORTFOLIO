@@ -35,11 +35,14 @@ document.getElementById('downloadResume')?.addEventListener('click', function(e)
     // In production, replace href="#" with href="timothy_nelson_cv.pdf"
 });
 
-// ===== CONTACT FORM (demo) =====
+// ===== CONTACT FORM (UPDATED: No e.preventDefault()) =====
 document.getElementById('contactForm')?.addEventListener('submit', function(e) {
-    e.preventDefault();
-    alert('✅ Thank you for your message, Timothy will get back to you soon!');
-    this.reset();
+    // Show "Sending..." feedback
+    const button = this.querySelector('button[type="submit"]');
+    const originalText = button.textContent;
+    button.textContent = 'Sending...';
+    button.disabled = true;
+    // Form will now submit to Formspree normally
 });
 
 // ===== SKILL BARS ANIMATION ON SCROLL (lightweight) =====
